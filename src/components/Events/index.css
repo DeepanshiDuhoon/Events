@@ -1,0 +1,24 @@
+.events-container {
+  display: flex;
+  font-family: 'Roboto';
+  min-height: 100vh;
+}
+.left-container {
+  background-color: #475569;
+  padding: 20px;
+  width: 60%;
+  min-height: 100vh;
+  color: #ffffff;
+}
+.heading {
+  color: #ffffff;
+}
+.events {
+  display: flex;
+  flex-wrap: wrap;
+}
+.right-container {
+  width: 40%;
+  height: 100%;
+  padding: 10px;
+}
